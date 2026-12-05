@@ -1,0 +1,8 @@
+
+# Compiled Java files
+bin/
+*.class
+
+# Generated files
+data/processed_files.txt
+data/daily_reconciliation_report.txt
